@@ -43,6 +43,6 @@ const out = [
 for (const o of out) {
   let img = sharp(Buffer.from(svg({ size: o.size, pad: o.pad })));
   if (o.bg) img = img.flatten({ background: o.bg });
-  await img.png().toFile(o.file);
-  console.log('wrote', o.file);
+  await img.png().toFile('public/' + o.file);
+  console.log('wrote public/' + o.file);
 }

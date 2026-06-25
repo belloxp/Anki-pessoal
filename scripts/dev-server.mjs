@@ -4,7 +4,7 @@ import { readFile } from 'node:fs/promises';
 import { extname, join, normalize } from 'node:path';
 import { neon } from '@neondatabase/serverless';
 
-const ROOT = process.cwd();
+const ROOT = join(process.cwd(), 'public');
 const PORT = process.env.PORT || 4321;
 const sql = neon(process.env.DATABASE_URL);
 
